@@ -8,15 +8,15 @@ frm.addEventListener("submit", (e) => {
 
   const valor = Number(frm.inValor.value);
 
-  const notas100 = valor / 100;
+  const notas100 = Math.round(valor / 100);
   let resto = valor % 100;
 
-  const notas50 = valor / 50;
+  const notas50 = Math.round(resto / 50);
   resto = resto % 50;
 
-  const notas10 = resto / 10;
+  const notas10 = Math.round(resto / 10);
 
-  resp100.innerText = `Notas de R$ 100: ${notas100}`;
-  resp50.innerText = `Notas de R$ 50: ${notas50}`;
-  resp10.innerText = `Notas de R$ 10: ${notas10}`;
+  resp100.innerText = `Notas de R$ 100: ${(notas100)}`;
+  resp50.innerText = `Notas de R$ 50: ${(notas50)}`;
+  resp10.innerText = `Notas de R$ 10: ${(notas10)}`;
 });
