@@ -6,9 +6,9 @@ frm.addEventListener("submit", (e) => {
   e.preventDefault();
 
   const numero = frm.inNumero.value;
-  const dobro = numero + numero;
+  const dobro = numero * 2;
 
-  if (numero % 2 === 1) {
+  if (numero % 2 === 0) {
     resp.innerText = `${numero} e par`;
   } else {
     resp.innerText = `${numero} e impar`;
