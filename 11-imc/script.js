@@ -8,7 +8,8 @@ frm.addEventListener("submit", (e) => {
   const peso = Number(frm.inPeso.value);
   const altura = Number(frm.inAltura.value);
 
-  const imc = peso / altura;
+  const imc = (altura * altura) / peso;
+  
 
   respImc.innerText = `IMC: ${imc.toFixed(2)}`;
 
