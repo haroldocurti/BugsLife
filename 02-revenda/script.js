@@ -8,7 +8,7 @@ frm.addEventListener("submit", (e) => {
   const modelo = frm.inModelo.value;
   const preco = Number(frm.inPreco.value);
 
-  const entrada = preco / 5;
+  const entrada = preco / 2;
   const parcela = preco / 12;
 
   respModelo.innerText = `Promocao: ${modelo}`;
