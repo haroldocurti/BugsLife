@@ -13,7 +13,7 @@ frm.addEventListener("submit", (e) => {
 
   respMedia.innerText = `${nome}, sua media e ${media.toFixed(1)}`;
 
-  if (media > 7) {
+  if (media >= 7) {
     respSituacao.innerText = "Situacao: aprovado";
   } else {
     respSituacao.innerText = "Situacao: reprovado";
