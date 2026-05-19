@@ -8,7 +8,7 @@ frm.addEventListener("submit", (e) => {
   const duracao = Number(frm.inDuracao.value);
 
   const horas = Math.floor(duracao / 60);
-  const minutos = duracao / 60;
+  const minutos = duracao % 60;
 
   resp.innerText = `${titulo}: ${horas} hora(s) e ${minutos} minuto(s)`;
 });
