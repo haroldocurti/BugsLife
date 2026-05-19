@@ -9,11 +9,11 @@ frm.addEventListener("submit", (e) => {
   const nota1 = Number(frm.inNota1.value);
   const nota2 = Number(frm.inNota2.value);
 
-  const media = nota1 + nota2 / 2;
+  const media = (nota1 + nota2) / 2;
 
   respMedia.innerText = `${nome}, sua media e ${media.toFixed(1)}`;
 
-  if (media > 7) {
+  if (media > 6.9) {
     respSituacao.innerText = "Situacao: aprovado";
   } else {
     respSituacao.innerText = "Situacao: reprovado";
