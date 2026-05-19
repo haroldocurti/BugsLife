@@ -7,9 +7,8 @@ frm.addEventListener("submit", (e) => {
 
   const medicamento = frm.inMedicamento.value;
   const preco = Number(frm.inPreco.value);
-
-  const promocao = Math.ceil(preco);
-
+  const promocao = Math.floor(preco * 2);
+  
   respMedicamento.innerText = `Promocao de ${medicamento}`;
   respPromocao.innerText = `Leve 2 por apenas R$ ${promocao.toFixed(2)}`;
 });
